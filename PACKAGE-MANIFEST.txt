@@ -1,0 +1,44 @@
+Project: iOSpectra
+Version: v0.1.0-alpha.1
+Description: Open-Source iOS Firmware Research & Binary Analysis Framework
+Copyright: Copyright 2026 Rohit Dahiya
+License: Apache License 2.0
+SPDX: Apache-2.0
+Packaging date UTC: 2026-12-02T21:13:14Z
+
+Included files: relative path | size in bytes | SHA-256
+.gitignore | 1120 | 02b43c00e1be71f749a954b4657239c970089b6479abf0e7b210e0287d2992fb
+adapters/BinDiff/ParseBinDiff.py | 5120 | 4538c12b1bb7f710ff0a10922715c55cfcffc04028e27ac443aacb6ccffd2097
+adapters/Ghidra/ExportFunctionInventory.java | 3329 | 0f57072dc4e4a86060b77aa4bf21b85a133be941853ae8ed03d6da95cccac9a9
+config/pipeline.json | 1354 | 07c0cc845deb9b30d6ea7b847aad45a79ae9a8c5e915ec5970e44ed14c7ffdb9
+docs/architecture.md | 4537 | 7dc3615fdf916f41f0904b38d82aa4c322bc25769c8de61077b48c111d95c3ad
+docs/execution-guide.md | 4289 | 028dbba1324f628b0c0e87e609eca9188d23ed186c26bfb2e54746ee080025ff
+docs/integration-validation.md | 3448 | a97df84f6a370571130a8b608d9a282aca97a9f9c29d55ec7241d2fea08d1646
+docs/research-methodology.md | 2103 | 05af41896421fdace5e028f6ec0ea194abd419ee6ca66da9c752e956f81175fb
+docs/third-party-notices.md | 4697 | c3046f04d7c0a831cfc1e853a3467250279cb494ad96fb438e71135e416570e9
+docs/troubleshooting.md | 4492 | fcd3feb323e65ca0d72b4dfd332cd536e63ceaedd20b324e96ef24c9edc871ca
+docs/windows-installation.md | 7115 | 1a46d9658b1ffcee76f7fcefab59deab7d9fbf967aed1fd9003ee1ae18267f72
+integration-tests/fixtures/baseline-minimal.c | 443 | 9e67b5205127dc169e49ef682448f0ad08b0c92c8f84ffc0f6cfb7ad75e5789d
+integration-tests/fixtures/target-minimal.c | 486 | e99b763bd55cf67a7c3ac5ac1b62a8c9cd4f94262ed8990522774164fe2fd0ca
+integration-tests/Run-SyntheticIntegration.ps1 | 7418 | d09b33ec5f7c1f0a42868769a52a95a59d571feec4a1642f4f695ce9a6defacb
+LICENSE | 11426 | 504c02535e496c6b76efac6c1da82d82bc39106d7a1863201a87d11cfefd795f
+README.md | 8270 | ce252994e516d5767ff0c59cbfed558362ba4a518c2975a8f91f45178cad04f4
+src/IosResearchPipeline/IosBinaryDiff.psm1 | 12543 | 39d878e042e974fbab2a0eab8c06dc56176608d5004327eeb2a8955926a6ab3d
+src/IosResearchPipeline/IosFirmwareExtraction.psm1 | 14327 | ac2035c0f4aa1cf3dd063446bea8f2aa70f57545738f949050b5d488f28f8f51
+src/IosResearchPipeline/IosFirmwareInventory.psm1 | 10995 | 35f3a76cab1e38b5600fb240d0ed6c6f734929623d593ed6479192f9192d9860
+src/IosResearchPipeline/IosGhidraAdapter.psm1 | 17817 | 423c6b03b4ddcadfd407473c05f444d8ba3119615c4bd68a6adfec72312c6778
+src/IosResearchPipeline/IosMachOInventory.psm1 | 11295 | fcd059a9821d75e260fad2796b1f15f8cf8b9988f258bc817518854d9f272cdc
+src/IosResearchPipeline/IosResearchConfig.psm1 | 3757 | 29ba263dda6d3453211ac28804480f0edee34465087393f89c476191a3a57e9f
+src/IosResearchPipeline/IosResearchEnvironment.psm1 | 35058 | abfa316f72eb7b436c503bbf08314f672401a0c03dcb20daa59903b0ac13ca2d
+src/IosResearchPipeline/IosResearchPipeline.psd1 | 1493 | d896768907476198212cc6ae48ab302e6aa23552fe23b5ee930a903d5e6f1cd2
+src/IosResearchPipeline/IosResearchPipeline.psm1 | 60610 | 97d1c0be5ea5d4de581f2d96998a6bea8ef699962257008c4e52d1ce6b728bd6
+src/IosResearchPipeline/IosResearchReporting.psm1 | 18136 | 081762621da238173d06045e69d9c71459a970ebd44373199592a123f48c416c
+src/IosResearchPipeline/IosResearchState.psm1 | 12962 | 6f097074403c204b27e086b1aa1dc55da6566ed9d944d6dab1cbae9210a06815
+src/IosResearchPipeline/IosSecurityAnalysis.psm1 | 10266 | 592bf2b2e9a8f1004984014cdbf3eea687ffeca665e6ace7eeada433f34a0aa5
+src/IosResearchPipeline/IosSharedCache.psm1 | 15442 | 87faf6d7d05d08e3fcf566b945ffb3922fec1dbe17bba8b3544578db1634f901
+Start-IOSResearch.ps1 | 2809 | 33f48a05829ffd64de43c78048e9d4b3bc535c7ed0cb65128c7d1970ba4a3ad8
+tests/fixtures/bindiff-synthetic.sql | 1632 | f26a5edf1834038093bbd071fa0f35b2a43e9a6b939f76937cd9e229e3ab98a6
+tests/fixtures/existing-run-metadata-copy.json | 1748 | 391896749bcc7512ee494fe7cbce79142cb3c057dc3e5f88984e625267d81468
+tests/Run-MockTests.ps1 | 50413 | fa05aa0a491080ecc21ded470612f002149c13bda601cb83b62202671eca3b76
+tests/Run-ReliabilityTests.ps1 | 10839 | ee6bceda698ff4be1b4af896de549eecd4834d32bc77e07afb76a258875d355e
+PACKAGE-MANIFEST.txt | 4170 | SHA-256 omitted (self-reference)

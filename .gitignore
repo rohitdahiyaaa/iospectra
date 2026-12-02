@@ -1,0 +1,66 @@
+# Local firmware and extracted research data
+*.ipsw
+*.ota
+*.zip
+*.dmg
+*.img4
+*.im4p
+*.im4m
+*.dyld
+*.dyld_shared_cache
+Firmware/
+Payload/
+Extracted/
+shared-cache/
+
+# Local run state and generated analysis artifacts
+/data/
+/output/
+/config/data/
+**/runs/
+*.BinExport
+*.BinDiff
+*.BinDiff-journal
+*.sqlite-wal
+*.sqlite-shm
+*.gpr
+*.rep/
+ghidra.log
+function-inventory.json
+run-manifest.json
+pipeline.log
+
+# Integration-only outputs (keep source scripts/docs; omit host artifacts)
+integration-tests/**/analysis output*/
+integration-tests/**/pipeline output*/
+integration-tests/results/
+integration-tests/**/*.exe
+integration-tests/**/*.BinExport
+integration-tests/**/*.BinDiff
+integration-tests/**/*.log
+integration-tests/**/integration-pipeline*.json
+integration-tests/**/pipeline-report-summary.json
+integration-tests/**/REAL-INTEGRATION-REPORT.md
+
+# Python and editor/build caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+obj/
+bin/
+.vs/
+.idea/
+.vscode/
+
+# Local credentials and conversation artifacts
+.env
+.env.*
+!.env.example
+ios-debug-session.md
+
+# Archives created for packaging
+*.zip
