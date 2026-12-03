@@ -1,0 +1,2 @@
+<!-- Copyright 2026 Rohit Dahiya | SPDX-License-Identifier: Apache-2.0 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none"><defs><linearGradient id="g" x1="5" y1="5" x2="43" y2="43"><stop stop-color="#8bc7ff"/><stop offset="1" stop-color="#9d83ff"/></linearGradient></defs><path d="M24 3.5 43 14.4v19.2L24 44.5 5 33.6V14.4L24 3.5Z" stroke="url(#g)" stroke-width="1.5"/><path d="m24 11 11.2 6.5v13L24 37l-11.2-6.5v-13L24 11Z" fill="#111727" stroke="url(#g)"/><path d="m24 16 7 8-7 8-7-8 7-8Z" fill="url(#g)"/></svg>
